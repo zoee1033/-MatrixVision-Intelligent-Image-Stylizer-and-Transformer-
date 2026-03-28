@@ -25,5 +25,4 @@ This project is a Flask-based image processing web application that performs var
 4. Open browser and go to:
    http://127.0.0.1:5000/
 
-## Author
-Dhanush
+
